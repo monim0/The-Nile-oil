@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://monim0.github.io/The-Nile/sitemap.xml
